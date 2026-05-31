@@ -1,0 +1,13 @@
+node_modules/
+.serverless/
+.terraform/
+dist/
+coverage/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.vscode/
+.idea/
+*.log
+*.tsbuildinfo
